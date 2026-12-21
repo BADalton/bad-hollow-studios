@@ -250,6 +250,30 @@
 @media(max-width:530px){.worlds-secondary{grid-template-columns:1fr}.worlds-secondary .world-card{min-height:0;display:grid;grid-template-columns:90px 1fr;column-gap:16px}.worlds-secondary .world-art{grid-column:1;grid-row:2/4}.worlds-secondary .world-text{grid-column:2;grid-row:2/4;margin-top:12px}.worlds-secondary .world-actions{grid-column:1/-1}.world-break{font-size:8px}.world-break span:last-child{display:none}.next-grid{grid-template-columns:1fr}.next-item{min-height:140px}.world-card{padding:20px}.file-actions{display:grid;grid-template-columns:1fr}.file-actions .button{width:100%}}
 @media(prefers-reduced-motion:reduce){.world-card:hover,.world-card:hover .world-art img{transform:none!important}}
 
+
+/* House of Hollow: original studio motion ribbon, restored after the signature section. */
+.hollow-ribbon{position:relative;isolation:isolate;overflow:hidden;min-height:66px;display:flex;align-items:center;
+ background:linear-gradient(100deg,#0c111a,#1c1b2b 31%,#121927 69%,#0c111b);
+ border-block:1px solid rgba(203,215,234,.26);
+ box-shadow:inset 0 1px 0 rgba(240,246,255,.035),inset 0 -1px 0 rgba(240,246,255,.025)}
+.hollow-ribbon:before,.hollow-ribbon:after{content:"";position:absolute;top:0;bottom:0;width:85px;z-index:2;pointer-events:none}
+.hollow-ribbon:before{left:0;background:linear-gradient(90deg,#0c111a,transparent)}
+.hollow-ribbon:after{right:0;background:linear-gradient(270deg,#0c111a,transparent)}
+.hollow-ribbon-rail{display:flex;width:max-content;flex:none;will-change:transform;animation:hollowMarquee 35s linear infinite}
+.hollow-ribbon-group{display:flex;align-items:center;gap:27px;flex:none;white-space:nowrap;padding:19px 27px 19px 0}
+.hollow-ribbon-group span{font:800 10px/1.4 var(--sans);letter-spacing:.24em;color:#d5dfeb;text-transform:uppercase}
+.hollow-ribbon-group b{color:#b53d60;font:700 13px var(--sans);text-shadow:0 0 15px rgba(191,55,91,.3)}
+.hollow-ribbon:hover .hollow-ribbon-rail,.hollow-ribbon:focus-within .hollow-ribbon-rail,.hollow-ribbon.is-paused .hollow-ribbon-rail{animation-play-state:paused}
+.hollow-ribbon-toggle{position:absolute;right:12px;top:50%;z-index:3;transform:translateY(-50%);cursor:pointer;
+ display:flex;align-items:center;gap:8px;border:1px solid rgba(191,212,237,.32);border-radius:3px;
+ color:#b9c9db;background:rgba(10,14,23,.86);padding:8px 11px;font:800 9px var(--sans);letter-spacing:.1em}
+.hollow-ribbon-toggle:hover,.hollow-ribbon-toggle:focus-visible{color:#f2f6ff;border-color:rgba(223,234,247,.75)}
+.hollow-ribbon-pause{font-weight:800;font-size:12px}
+@keyframes hollowMarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:730px){.hollow-ribbon{min-height:58px}.hollow-ribbon-group{gap:18px;padding:17px 18px 17px 0}
+ .hollow-ribbon-group span{font-size:9px;letter-spacing:.15em}.hollow-ribbon-toggle{right:6px;padding:7px 9px}}
+@media(prefers-reduced-motion:reduce){.hollow-ribbon-rail{animation:none!important;will-change:auto}.hollow-ribbon-group[aria-hidden="true"]{display:none}}
+
 </style>
 </head>
 <body>
@@ -299,44 +323,44 @@
  <div class="world-head"><div><span class="eyebrow">01 / ENTER THE COLLECTION</span><h2 id="worldsTitle">Every world has<br><em>its own weather.</em></h2></div><p>One house. Seven distinctive worlds. Explore mysteries, mischief, puzzles, and quietly wonderful things. The mood is dark. The games don't have to be.</p></div>
  <div class="worlds-featured"><article class="world-card feature" data-world="Pittie Pop: Unleashed">
   <span class="world-tag"><span class="world-dot"></span>THE ARCADE / PACK 001</span>
-  <div class="world-art"><span class="world-ring" aria-hidden="true"></span><img src="https://badhollowstudios.com/pittie-pop.png?v=20261028b" loading="lazy" decoding="async" alt="Pittie Pop: Unleashed app icon"></div>
+  <div class="world-art"><span class="world-ring" aria-hidden="true"></span><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/c7/6b/28c76b59-a228-2496-b6f2-9b501ca48f50/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" loading="lazy" decoding="async" alt="Pittie Pop: Unleashed app icon"></div>
   <div class="world-text"><div class="world-num">WORLD / 01</div><h3>Pittie Pop: Unleashed</h3><p>Match toys and master four pups’ powers across 750 levels. Use Leela’s Lane Rush to clear a row or column.</p></div>
   <div class="world-actions "><a href="https://apps.apple.com/us/app/pittie-pop-unleashed/id6820443784" target="_blank" rel="noopener noreferrer" class="world-store " aria-label="Pittie Pop: Unleashed on the App Store">iOS <span aria-hidden="true">↗</span></a><a href="https://play.google.com/store/apps/details?id=com.badhollowstudios.pittie_pop" target="_blank" rel="noopener noreferrer" class="world-store " aria-label="Pittie Pop: Unleashed on Google Play">Android <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="world-card feature" data-world="Guilt Grid">
   <span class="world-tag"><span class="world-dot"></span>THE MYSTERY / CASE 001</span>
-  <div class="world-art"><span class="world-ring" aria-hidden="true"></span><img src="https://is4-ssl.mzstatic.com/image/thumb/Purple211/v4/48/a4/6f/48a46fdf-d5f8-17fa-b16b-c747c163f7ac/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg" loading="lazy" decoding="async" alt="Guilt Grid app icon"></div>
+  <div class="world-art"><span class="world-ring" aria-hidden="true"></span><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/16/bd/8b16bdb0-6b6c-2cb6-c0f7-61ed632f6e10/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" loading="lazy" decoding="async" alt="Guilt Grid app icon"></div>
   <div class="world-text"><div class="world-num">WORLD / 02</div><h3>Guilt Grid</h3><p>Follow the clues. Question the alibis. A whole archive of murder mysteries, one logic grid at a time.</p></div>
   <div class="world-actions "><a href="/guilt-grid/"  class="world-store world-try" aria-label="Guilt Grid play free cases">Try Cases <span aria-hidden="true">↗</span></a><a href="https://apps.apple.com/app/apple-store/id6791083356?pt=129173710&amp;ct=Studio_Website&amp;mt=8" target="_blank" rel="noopener noreferrer" class="world-store " aria-label="Guilt Grid on the App Store">iOS <span aria-hidden="true">↗</span></a><a href="https://play.google.com/store/apps/details?id=com.badhollowstudios.guiltgrid" target="_blank" rel="noopener noreferrer" class="world-store " aria-label="Guilt Grid on Google Play">Android <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="world-card feature" data-world="Pittie Puzzles">
   <span class="world-tag"><span class="world-dot"></span>THE COZY COLLECTION / 001</span>
-  <div class="world-art"><span class="world-ring" aria-hidden="true"></span><img src="https://badhollowstudios.com/pittie-puzzles.png" loading="lazy" decoding="async" alt="Pittie Puzzles app icon"></div>
+  <div class="world-art"><span class="world-ring" aria-hidden="true"></span><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/67/d8/f767d8a3-768a-22ea-218b-82ade554f8e9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" loading="lazy" decoding="async" alt="Pittie Puzzles app icon"></div>
   <div class="world-text"><div class="world-num">WORLD / 03</div><h3>Pittie Puzzles</h3><p>1,300 cozy path puzzles, four lovable pups, and enough charm to make your commute considerably better.</p></div>
   <div class="world-actions "><a href="https://apps.apple.com/us/app/pittie-puzzles/id6816330434" target="_blank" rel="noopener noreferrer" class="world-store " aria-label="Pittie Puzzles on the App Store">iOS <span aria-hidden="true">↗</span></a><a href="https://play.google.com/store/apps/details?id=com.pittiepuzzles.pittie_puzzles" target="_blank" rel="noopener noreferrer" class="world-store " aria-label="Pittie Puzzles on Google Play">Android <span aria-hidden="true">↗</span></a></div>
 </article></div>
  <div class="world-break"><span>MORE FROM THE HOUSE</span><span>04 / MORE ORIGINAL RELEASES</span></div>
  <div class="worlds-secondary"><article class="world-card secondary" data-world="Fade/Away">
   <span class="world-tag"><span class="world-dot"></span>THE UTILITIES / 001</span>
-  <div class="world-art"><span class="world-ring" aria-hidden="true"></span><img src="https://badhollowstudios.com/fade-away.png" loading="lazy" decoding="async" alt="Fade/Away app icon"></div>
+  <div class="world-art"><span class="world-ring" aria-hidden="true"></span><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/b7/60/5ab760cf-9212-7050-e402-7980dfb1429a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" loading="lazy" decoding="async" alt="Fade/Away app icon"></div>
   <div class="world-text"><div class="world-num">WORLD / 04</div><h3>Fade/Away</h3><p>Temporary email that disappears when its time is up. A simple, deliberate little privacy tool.</p></div>
   <div class="world-actions "><a href="https://apps.apple.com/us/app/fade-away/id6793329641" target="_blank" rel="noopener noreferrer" class="world-store " aria-label="Fade/Away on the App Store">iOS <span aria-hidden="true">↗</span></a><a href="https://play.google.com/store/apps/details?id=com.badhollowstudios.fadeaway" target="_blank" rel="noopener noreferrer" class="world-store " aria-label="Fade/Away on Google Play">Android <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="world-card secondary" data-world="Scratch Vault">
   <span class="world-tag"><span class="world-dot"></span>THE REVEAL / 001</span>
-  <div class="world-art"><span class="world-ring" aria-hidden="true"></span><img src="https://badhollowstudios.com/scratch-vault.png?v=20261028b" loading="lazy" decoding="async" alt="Scratch Vault app icon"></div>
+  <div class="world-art"><span class="world-ring" aria-hidden="true"></span><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/eb/a8/55eba8e8-d7be-23fc-5827-cb2d8c677243/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" loading="lazy" decoding="async" alt="Scratch Vault app icon"></div>
   <div class="world-text"><div class="world-num">WORLD / 05</div><h3>Scratch Vault</h3><p>Beautifully themed digital scratch-offs and virtual rewards. The reveal is the whole point.</p></div>
   <div class="world-actions single"><a href="https://apps.apple.com/us/app/scratch-vault/id6800211745" target="_blank" rel="noopener noreferrer" class="world-store " aria-label="Scratch Vault on the App Store">iOS <span aria-hidden="true">↗</span></a><span class="world-soon" aria-label="Android coming soon">Android soon</span></div>
 </article>
 <article class="world-card secondary" data-world="Totality">
   <span class="world-tag"><span class="world-dot"></span>THE CELESTIAL / 001</span>
-  <div class="world-art"><span class="world-ring" aria-hidden="true"></span><img src="https://badhollowstudios.com/totality.png" loading="lazy" decoding="async" alt="Totality app icon"></div>
+  <div class="world-art"><span class="world-ring" aria-hidden="true"></span><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/88/56/62/885662c9-9248-21dd-91e2-ea68c246dd64/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" loading="lazy" decoding="async" alt="Totality app icon"></div>
   <div class="world-text"><div class="world-num">WORLD / 06</div><h3>Totality</h3><p>Fifty levels of moons, motion, and satisfying celestial alignment.</p></div>
   <div class="world-actions single"><a href="https://apps.apple.com/us/app/totality-the-art-of-alignment/id6825215404" target="_blank" rel="noopener noreferrer" class="world-store " aria-label="Totality on the App Store">iOS <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="world-card secondary" data-world="Pocket Mission">
   <span class="world-tag"><span class="world-dot"></span>THE GOOD / 001</span>
-  <div class="world-art"><span class="world-ring" aria-hidden="true"></span><img src="https://badhollowstudios.com/pocket-mission.png" loading="lazy" decoding="async" alt="Pocket Mission app icon"></div>
+  <div class="world-art"><span class="world-ring" aria-hidden="true"></span><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/b7/0a/16b70a0e-e8c6-2e49-88dc-4c6baa6de229/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg" loading="lazy" decoding="async" alt="Pocket Mission app icon"></div>
   <div class="world-text"><div class="world-num">WORLD / 07</div><h3>Pocket Mission</h3><p>Small acts, meaningful moments. Explore 420+ bite-sized kindness missions, gentle streaks, and everyday wins with no ads or pressure.</p></div>
   <div class="world-actions single"><a href="https://apps.apple.com/us/app/pocket-mission/id6823531764" target="_blank" rel="noopener noreferrer" class="world-store " aria-label="Pocket Mission on the App Store">iOS <span aria-hidden="true">↗</span></a></div>
 </article></div>
@@ -355,6 +379,13 @@
 <span class="facet-badge">OBJECT / 001 · THE HOLLOW FACET</span></div>
 <div><div class="eyebrow">02 / The signature</div><h2 id="signatureTitle">Forged in rain.<br><em>Finished in silver.</em></h2><p>The Pacific Northwest, storm-carved mountain silhouettes, cold precious metals, and a single flash of crimson. This is our visual language. Quietly theatrical. Unmistakably ours.</p><p>Underneath the atmosphere are games made to be enjoyed, not just admired. A beautiful entrance should always lead somewhere interesting.</p><div class="mantra">STORM <span class="slash">/</span> SILVER <span class="slash">/</span> THE UNEXPECTED</div></div>
 </div></section>
+<section class="hollow-ribbon" aria-label="BAD Hollow Studios moving brand ribbon">
+ <div class="hollow-ribbon-rail" id="hollowRibbonRail">
+  <div class="hollow-ribbon-group"><span>FORM FOLLOWS FEELING</span><b aria-hidden="true">✦</b><span>ORIGINAL WORLDS</span><b aria-hidden="true">✦</b><span>INTENTIONALLY UNUSUAL</span><b aria-hidden="true">✦</b><span>SMALL STUDIO / BIG IDEAS</span><b aria-hidden="true">✦</b><span>MADE UNDER DARK SKIES</span><b aria-hidden="true">✦</b></div>
+  <div class="hollow-ribbon-group" aria-hidden="true"><span>FORM FOLLOWS FEELING</span><b>✦</b><span>ORIGINAL WORLDS</span><b>✦</b><span>INTENTIONALLY UNUSUAL</span><b>✦</b><span>SMALL STUDIO / BIG IDEAS</span><b>✦</b><span>MADE UNDER DARK SKIES</span><b>✦</b></div>
+ </div>
+ <button type="button" id="hollowRibbonToggle" class="hollow-ribbon-toggle" aria-pressed="false" aria-label="Pause scrolling ribbon"><span class="hollow-ribbon-pause" aria-hidden="true">Ⅱ</span><span id="hollowRibbonToggleText">Pause</span></button>
+</section>
 <section class="files new-files" id="the-files" aria-labelledby="filesTitle"><div class="wrap files-grid">
  <div class="file-example"><div class="file-corner"><span>BAD HOLLOW / FILE 001</span><span>◇</span></div><h3>Every alibi<br>has a crack.</h3><div class="file-bottom"><b>THE HOLLOW FILES</b> &nbsp; / &nbsp; GUILT GRID &nbsp; / &nbsp; CASE NOTES</div></div>
  <div class="files-copy"><span class="eyebrow">04 / THE HOLLOW FILES</span><h2 id="filesTitle">Recognizable<br><em>in the wild.</em></h2>
@@ -391,6 +422,20 @@ document.addEventListener('visibilitychange',()=>{visible=!document.hidden;if(vi
 window.addEventListener('resize',()=>{resize();if(enabled)start();},{passive:true});
 if(reduced.addEventListener)reduced.addEventListener('change',()=>{resize();setMode(!reduced.matches);});
 resize();setMode(enabled);
+})();
+</script>
+<script>
+(function(){
+ const ribbon=document.querySelector('.hollow-ribbon');
+ const button=document.getElementById('hollowRibbonToggle');
+ const label=document.getElementById('hollowRibbonToggleText');
+ if(!ribbon||!button||!label)return;
+ button.addEventListener('click',function(){
+   const paused=ribbon.classList.toggle('is-paused');
+   button.setAttribute('aria-pressed',String(paused));
+   button.setAttribute('aria-label',paused?'Resume scrolling ribbon':'Pause scrolling ribbon');
+   label.textContent=paused?'Resume':'Pause';
+ });
 })();
 </script>
 </body></html>
