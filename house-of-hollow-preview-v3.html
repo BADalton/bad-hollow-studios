@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b11"><meta name="robots" content="noindex,nofollow">
+<meta name="description" content="A design preview for BAD Hollow Studios: House of Hollow.">
+<title>House of Hollow / Dark Storm 03 — BAD Hollow Studios</title>
+<link rel="icon" href="https://badhollowstudios.com/bad-hollow-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#080a11;--deep:#10121e;--slate:#1c2230;--iron:#465165;--mist:#aeb8c5;--metal:#d6dce4;--light:#f1f2f2;--sole:#b91c3b;--line:rgba(215,224,236,.2);--serif:"Cormorant Garamond",Georgia,serif;--sans:Manrope,system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:95px}body{margin:0;min-width:320px;color:var(--metal);background:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit}::selection{background:#851b37;color:#fff}:focus-visible{outline:2px solid #d0d9ec;outline-offset:4px}
+.wrap{width:min(100% - 72px,1280px);margin:0 auto}.eyebrow{font:700 10px/1.5 var(--sans);text-transform:uppercase;letter-spacing:.3em;color:#aab4c6}.red-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--sole);box-shadow:0 0 18px #ee4169}.line{width:100%;height:1px;background:linear-gradient(90deg,transparent,#d4dce341,transparent)}.muted{color:var(--mist)}.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+.preview-bar{min-height:31px;background:#4a1424;border-bottom:1px solid #c2576f5c;text-align:center;display:flex;align-items:center;justify-content:center;font-size:9px;letter-spacing:.21em;text-transform:uppercase;color:#f3d5df;font-weight:800;padding:8px 16px;position:relative;z-index:25}
+.site-header{position:sticky;top:0;z-index:22;border-bottom:1px solid rgba(210,221,238,.13);background:rgba(8,10,18,.88);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.nav{height:81px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:13px;min-width:190px}.brand img{width:46px;height:46px;object-fit:cover;filter:grayscale(.45) brightness(1.13);mask-image:radial-gradient(circle,#000 44%,transparent 77%)}.brand-name{font:800 15px/1.1 var(--sans);letter-spacing:.17em;color:#f2f3f7}.brand-name span{display:block;font-size:8px;color:#9ea8b8;letter-spacing:.36em;padding-top:5px}.navlinks{display:flex;align-items:center;gap:29px}.navlinks a{font-size:10px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#bdc7d6;transition:color .2s}.navlinks a:hover{color:white}.navlinks .nav-book{border:1px solid #a7b0bf6c;border-radius:2px;padding:13px 18px;color:#fff}.nav-book span{color:#d63456;padding-left:8px}.navlinks .nav-book:hover{border-color:#e6e9ef}
+.hero{position:relative;min-height:790px;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 68% 42%,#2e31434a,transparent 51%),radial-gradient(ellipse at 12% 100%,#212a3f47,transparent 54%),#080b14}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.32;background-image:repeating-linear-gradient(121deg,transparent 0 152px,rgba(206,220,234,.07) 153px,transparent 154px),repeating-linear-gradient(31deg,transparent 0 160px,rgba(194,214,235,.04) 161px,transparent 162px);mask-image:linear-gradient(90deg,transparent 5%,#000 60%,transparent 100%)}
+.hero .mountain-range{position:absolute;left:0;bottom:-2px;width:100%;height:45%;opacity:.7;pointer-events:none;z-index:-1}.mountain-range path{fill:#111827}.mountain-range .far{fill:#252d3d;opacity:.34}.mountain-range .near{fill:#0c111d;opacity:.88}
+.rain-layer{position:absolute;inset:-80px 0 0;z-index:-1;pointer-events:none;opacity:.35;mix-blend-mode:screen;background:repeating-linear-gradient(104deg,transparent 0 96px,rgba(199,218,238,.14) 97px,transparent 98px);background-size:570px 100%;animation:rainfall 10s linear infinite}.rain-layer:after{content:"";position:absolute;inset:0;opacity:.3;background:repeating-linear-gradient(104deg,transparent 0 47px,rgba(215,228,239,.10) 48px,transparent 49px);background-size:350px 100%;animation:rainfall 13s linear infinite reverse}.rain-off .rain-layer{opacity:0}@keyframes rainfall{from{transform:translateX(-110px)}to{transform:translateX(110px)}}
+.hero-layout{min-height:700px;display:grid;grid-template-columns:1.06fr .94fr;align-items:center;gap:50px;padding-block:76px 88px}.hero-copy{position:relative;z-index:5}.hero-upper{display:flex;align-items:center;gap:12px;margin-bottom:31px}.hero-upper .small-rule{height:1px;width:54px;background:#adbcc9}
+.hero h1{font:500 clamp(65px,8.5vw,127px)/.87 var(--serif);letter-spacing:-.051em;margin:0 0 29px;color:#f3f2f2}.hero h1 em{font-weight:400;color:#c2cbd9}.hero h1 .break{display:block}.hero h1 .under{position:relative}.hero h1 .under:after{content:"";position:absolute;bottom:1px;left:2px;width:100%;height:2px;background:linear-gradient(90deg,transparent,var(--sole),transparent);transform:rotate(-1deg)}
+.hero-lead{max-width:520px;font-size:14px;line-height:1.95;letter-spacing:.012em;color:#bac4d0;margin:0 0 29px}.hero-lead strong{color:#eeeef1;font-weight:700}
+.hero-buttons{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:37px}.button{min-height:51px;display:inline-flex;align-items:center;justify-content:center;gap:15px;border:1px solid #b9c1ce8f;padding:15px 18px;font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;transition:transform .2s,border-color .2s,background .2s;cursor:pointer}.button:hover{transform:translateY(-2px);border-color:#f4f6fa}.button.solid{background:linear-gradient(120deg,#dce3ea,#9eabbf);border-color:#bec9d7;color:#151823}.button.ghost{background:rgba(10,12,22,.4);color:#e1e6ee}.button.ghost svg{width:16px;height:16px}.hero-stat{display:flex;align-items:center;gap:17px;color:#a9b5c4}.hero-stat .number{font:500 49px/.95 var(--serif);color:#eee}.hero-stat p{margin:0;font:700 10px/1.9 var(--sans);letter-spacing:.14em;text-transform:uppercase}.hero-stat span{color:#73879d}
+.portal-frame{position:relative;width:min(100%,540px);aspect-ratio:1;display:grid;place-items:center;justify-self:center;isolation:isolate}.portal-frame:before{content:"";position:absolute;width:95%;height:95%;clip-path:polygon(25% 0,75% 0,100% 25%,100% 75%,75% 100%,25% 100%,0 75%,0 25%);border:1px solid rgba(211,228,244,.22);background:linear-gradient(130deg,rgba(238,243,249,.1),transparent 23% 69%,rgba(191,211,232,.07));box-shadow:0 0 54px rgba(82,108,139,.1);transform:rotate(22.5deg);animation:framefloat 14s ease-in-out infinite}
+.portal-frame:after{content:"";position:absolute;width:74%;height:74%;border:1px solid rgba(206,219,233,.22);border-radius:50%;box-shadow:0 0 0 43px rgba(172,186,215,.015),inset 0 0 45px rgba(208,231,247,.06)}
+.portal-frame img{width:79%;height:79%;object-fit:contain;filter:grayscale(.12) contrast(1.04) drop-shadow(0 0 24px #9ba4c831);mask-image:radial-gradient(circle,#000 0 41%,rgba(0,0,0,.95) 54%,rgba(0,0,0,.47) 70%,transparent 85%);-webkit-mask-image:radial-gradient(circle,#000 0 41%,rgba(0,0,0,.95) 54%,rgba(0,0,0,.47) 70%,transparent 85%);position:relative;z-index:2}
+.portal-accent{position:absolute;width:75%;height:75%;border-radius:50%;border:1px dashed rgba(188,205,227,.23);transform:rotate(-28deg);animation:orbital 50s linear infinite}.portal-accent:after{content:"";position:absolute;left:9%;top:16%;width:7px;height:7px;background:var(--sole);border-radius:50%;box-shadow:0 0 24px #dd294c}.portal-frame .corner-label{position:absolute;top:2%;right:0;font:700 9px var(--sans);letter-spacing:.24em;color:#8f9aab}.portal-frame .bottom-label{position:absolute;bottom:0;left:5%;font:700 9px var(--sans);letter-spacing:.24em;color:#8f9aab}.fog{position:absolute;inset:18%;filter:blur(40px);background:radial-gradient(circle,#7888b222,transparent 67%);z-index:-2}
+@keyframes orbital{to{transform:rotate(332deg)}}@keyframes framefloat{50%{transform:rotate(24deg) translateY(8px)}}
+.hero-footer{position:absolute;left:0;right:0;bottom:25px;display:flex;justify-content:space-between;align-items:center;gap:20px;font:700 9px var(--sans);letter-spacing:.21em;color:#8e9bab;text-transform:uppercase}.rain-toggle{display:flex;align-items:center;gap:10px;color:#c6cbd5;background:transparent;border:1px solid #afb9ca55;padding:10px 13px;cursor:pointer;font-size:9px;letter-spacing:.18em;text-transform:uppercase}.rain-toggle:hover{border-color:#d6dfeb}.rain-toggle svg{width:14px}
+.collection{padding-block:105px 106px;position:relative}.section-header{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:38px}.section-header h2{font:500 clamp(45px,6.1vw,83px)/.98 var(--serif);letter-spacing:-.05em;color:#eeeff0;margin:15px 0 0}.section-header h2 em{font-weight:400;color:#abb7c9}.section-header p{font-size:12px;color:#95a4b6;line-height:1.8;max-width:310px;margin:0}
+.game-grid{display:grid;grid-template-columns:1.18fr 1fr 1fr;gap:15px;align-items:stretch}.game{position:relative;min-height:405px;background:linear-gradient(145deg,#171c2a,#0f121d);border:1px solid rgba(205,216,231,.18);padding:25px;display:flex;flex-direction:column;overflow:hidden;isolation:isolate;transition:border-color .25s,transform .25s}.game:hover{transform:translateY(-4px);border-color:#c9d5e26f}.game:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 88% 5%,rgba(126,141,187,.19),transparent 64%)}.game.hero-game{border-color:rgba(182,76,107,.45);background:linear-gradient(150deg,#1d1726,#10111c)}.game.hero-game:after{content:"";position:absolute;right:-45px;bottom:-55px;width:205px;height:205px;border:1px solid #b4436933;transform:rotate(45deg)}.game-kicker{font:800 9px/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#a7b3c2;display:flex;align-items:center;gap:8px}.game-icon{width:96px;height:96px;margin:22px 0 28px;object-fit:cover;border:1px solid #cbd7e64d;border-radius:22px;box-shadow:0 12px 33px rgba(0,0,0,.45)}.game h3{font:700 23px/1.2 var(--sans);letter-spacing:-.05em;color:#eee;margin:0 0 12px}.game p{font:400 12px/1.85 var(--sans);color:#aeb8c8;margin:0 0 25px;max-width:320px}.game-ctas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:auto}.game-ctas a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;white-space:nowrap;font:800 10px var(--sans);border:1px solid #bdc8d84d;background:#ffffff0c;color:#e6edf6;transition:background .2s,border-color .2s}.game-ctas a:hover{background:#ffffff23;border-color:#d8e6f3b0}.game-ctas a.full{grid-column:1/-1;background:rgba(155,33,66,.15);border-color:#b4406478}.game-ctas a.full:hover{background:rgba(155,33,66,.25)}
+.the-worlds{background:linear-gradient(180deg,#0e121e,#0b0e17);border-block:1px solid rgba(225,229,239,.1);padding:60px 0}.worlds-layout{display:flex;align-items:center;gap:25px;flex-wrap:wrap}.worlds-label{max-width:230px;min-width:220px;flex:1}.worlds-label h3{font:500 34px/1.1 var(--serif);color:#dfe4eb;margin:8px 0 5px}.worlds-label p{font:400 11px/1.7 var(--sans);color:#8998ac;margin:0}.worlds-list{display:flex;flex:3;gap:14px;flex-wrap:wrap}.world-mini{display:flex;align-items:center;gap:12px;border:1px solid #bec6d234;background:#151b2a80;padding:12px 16px;min-width:190px;flex:1;transition:background .2s}.world-mini:hover{background:#1e2639}.world-mini img{width:43px;height:43px;border-radius:10px;object-fit:cover}.world-mini span{font-size:11px;font-weight:700;color:#d7dce5}.world-mini small{display:block;font:500 9px var(--sans);color:#8a98ac;margin-top:5px}.world-mini.disabled{opacity:.68}
+.manifesto{padding:110px 0 120px;position:relative;overflow:hidden}.manifesto:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.14;background:repeating-radial-gradient(circle at 77% 48%,transparent 0 25px,rgba(198,215,232,.16) 26px,transparent 27px);mask-image:linear-gradient(90deg,transparent 32%,#000 100%)}.manifesto-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}.facet-art{aspect-ratio:1/1;max-width:470px;position:relative;display:grid;place-items:center;background:radial-gradient(circle,#8594b015,transparent 65%)}.facet-art svg{width:100%;height:100%}.facet-art .facet-badge{position:absolute;left:9%;bottom:12%;font:800 9px var(--sans);letter-spacing:.22em;color:#adb9c9}.manifesto h2{font:500 clamp(50px,7vw,84px)/.93 var(--serif);color:#edf0f3;letter-spacing:-.045em;margin:20px 0 28px}.manifesto h2 em{font-weight:400;color:#bac3d1}.manifesto p{font:400 13px/2 var(--sans);color:#a8b6c8;max-width:550px;margin:0 0 28px}.manifesto .mantra{font:700 11px var(--sans);letter-spacing:.18em;color:#d4dae4;text-transform:uppercase}.mantra .slash{color:#c53252;margin:0 13px}
+.files{padding:80px 0 105px;border-top:1px solid rgba(200,215,235,.13);background:radial-gradient(ellipse at 5% 100%,#25203548,transparent 46%),#090b14}.files-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}.file-example{border:1px solid #c9d4e467;background:#0b0f1a;position:relative;min-height:345px;padding:35px;display:flex;flex-direction:column;overflow:hidden}.file-example:before{content:"";position:absolute;inset:0;background:linear-gradient(125deg,transparent 46%,#8d97a21a 46.1%,transparent 46.3%),radial-gradient(ellipse at 90% 100%,#4b273542,transparent 50%);pointer-events:none}.file-example .file-corner{position:relative;color:#9cabc0;font:800 10px var(--sans);letter-spacing:.25em;display:flex;justify-content:space-between;align-items:center}.file-example h3{position:relative;margin:auto 0 17px;color:#eff0f3;font:500 clamp(41px,4vw,67px)/.93 var(--serif);letter-spacing:-.04em}.file-example .file-bottom{position:relative;padding-top:15px;border-top:1px solid #9eacbf4d;font:800 9px var(--sans);letter-spacing:.21em;color:#d7dce8}.file-example .file-bottom b{color:#d73a55;font-weight:800}.files-copy h2{font:500 clamp(47px,6vw,76px)/.98 var(--serif);letter-spacing:-.045em;color:#edeff3;margin:15px 0 20px}.files-copy p{font-size:13px;line-height:2;color:#a4b2c4;max-width:495px}.files-copy .button{margin-top:14px}
+.footer{padding:34px 0 41px;border-top:1px solid #c6d0de2b;display:flex;align-items:center;justify-content:space-between;gap:20px}.footer .small{font:800 10px/1.7 var(--sans);letter-spacing:.16em;color:#a7b4c3}.footer nav{display:flex;gap:22px;flex-wrap:wrap}.footer a{font:700 10px var(--sans);color:#c0cad8}.footer a:hover{color:#fff}
+@media(max-width:1080px){.wrap{width:min(100% - 52px,1280px)}.navlinks{gap:17px}.hero-layout{gap:18px}.hero h1{font-size:clamp(62px,8.4vw,103px)}.game-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.game{padding:20px}.game h3{font-size:20px}.game-ctas{grid-template-columns:1fr}.game-ctas a.full{grid-column:auto}.game-icon{width:85px;height:85px}.manifesto-grid{gap:30px}}
+@media(max-width:730px){.wrap{width:min(100% - 34px,1280px)}.nav{height:68px}.brand img{width:39px;height:39px}.brand-name{font-size:12px}.navlinks a:not(.nav-book){display:none}.navlinks .nav-book{font-size:9px;padding:11px}.hero{min-height:auto}.hero-layout{grid-template-columns:1fr;padding:70px 0 90px;min-height:auto}.hero-copy{order:1}.portal-frame{order:0;max-width:340px;max-height:340px}.hero h1{font-size:clamp(68px,12vw,112px)}.hero-lead{font-size:12px}.hero-upper{margin-bottom:23px}.hero-footer{bottom:20px}.hero-stat .number{font-size:36px}.hero-stat p{font-size:9px}.collection{padding-block:80px}.section-header{display:block}.section-header p{margin-top:18px}.game-grid{grid-template-columns:1fr;gap:13px}.game{min-height:325px;padding:23px;display:grid;grid-template-columns:104px 1fr;column-gap:22px;align-content:start}.game-kicker{grid-column:1/-1}.game-icon{grid-column:1;grid-row:2/4;margin:23px 0 0;width:95px;height:95px}.game h3{grid-column:2;grid-row:2;margin:24px 0 5px}.game p{grid-column:2;grid-row:3}.game-ctas{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:22px}.game-ctas a.full{grid-column:1/-1}.worlds-layout{display:block}.worlds-label{margin-bottom:24px}.manifesto{padding:70px 0 80px}.manifesto-grid{grid-template-columns:1fr}.facet-art{max-width:330px;justify-self:center}.files-grid{grid-template-columns:1fr}.file-example{order:1}.files-copy{order:0}.footer{flex-direction:column;align-items:flex-start}}
+@media(max-width:425px){.hero h1{font-size:66px}.hero-buttons{gap:8px}.button{font-size:9px;padding:12px}.game{grid-template-columns:77px 1fr;column-gap:18px;min-height:300px}.game-icon{width:73px;height:73px}.game h3{font-size:19px}.game p{font-size:11px}.game-ctas a{font-size:9px}.file-example{padding:24px;min-height:305px}.portal-frame{max-width:280px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rain-layer,.portal-accent,.portal-frame:before{animation:none!important}*,*::before,*::after{transition-duration:.01ms!important}}
+
+/* STORM EDITION / 002 — silver geometry, wet glass, PNW weather */
+.hero{background:radial-gradient(ellipse at 78% 25%,rgba(153,177,206,.22),transparent 42%),radial-gradient(ellipse at 66% 65%,rgba(63,83,114,.25),transparent 51%),linear-gradient(180deg,#131927,#0c101b 56%,#080b13)}
+.hero .rain-layer{z-index:1;opacity:.49;background:repeating-linear-gradient(104deg,transparent 0 81px,rgba(215,235,255,.22) 82px,transparent 83px);animation:rainfall 6s linear infinite}
+.hero .mountain-range{z-index:0;height:51%;opacity:1;filter:drop-shadow(0 -11px 21px rgba(149,168,204,.09))}
+.hero .mountain-range .far{fill:#46566a;opacity:.50}
+.hero .mountain-range path:not(.far):not(.near){fill:#243147;opacity:.86}
+.hero .mountain-range .near{fill:#0e1725;opacity:1}
+.storm-canvas{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;opacity:1;mix-blend-mode:screen}
+.storm-light{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 38% 50% at 80% 16%,rgba(204,222,246,.18),transparent 95%);animation:stormGlow 19s ease-in-out infinite}
+.storm-fog{position:absolute;left:-15%;right:-15%;bottom:4%;height:37%;z-index:1;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(198,216,238,.15) 35%,rgba(157,178,211,.13) 68%,transparent);filter:blur(31px);opacity:.65;animation:stormFog 16s ease-in-out infinite alternate}
+.storm-glass{position:absolute;inset:0;z-index:4;pointer-events:none;opacity:.38;mix-blend-mode:screen;background:radial-gradient(ellipse 17px 65px at 12% 23%,rgba(232,241,255,.22),transparent),radial-gradient(ellipse 11px 70px at 82% 36%,rgba(222,238,255,.2),transparent),radial-gradient(ellipse 12px 36px at 56% 78%,rgba(226,238,255,.2),transparent)}
+.hero-layout{position:relative;z-index:3}.hero-footer{z-index:5}.hero-copy{position:relative;z-index:5}
+.hero-upper{margin-bottom:16px}
+.storm-caption{display:inline-flex;align-items:center;gap:11px;font-size:9px;font-weight:800;letter-spacing:.2em;color:#d9e5f3;padding:10px 13px 10px 10px;margin-bottom:22px;background:linear-gradient(90deg,rgba(70,28,49,.7),transparent);border-left:1px solid #d64d6d8a}
+.storm-caption .signal{height:7px;width:7px;border-radius:50%;background:#d73359;box-shadow:0 0 18px #d73359;animation:stormGlow 4s ease-in-out infinite}
+.hero h1{color:#f4f6f8;text-shadow:0 7px 25px rgba(0,0,0,.48)}.hero h1 em{color:#dee6ef}
+.hero-lead{color:#c5d0de;text-shadow:0 2px 11px rgba(0,0,0,.42)}
+.portal-frame{filter:drop-shadow(0 4px 25px rgba(163,195,226,.12))}
+.portal-frame:before{border-color:rgba(219,233,255,.53);background:linear-gradient(125deg,rgba(237,246,255,.15),transparent 33% 62%,rgba(204,224,245,.12));box-shadow:0 0 56px rgba(117,149,191,.12)}
+.portal-frame:after{border-color:rgba(230,237,250,.36);box-shadow:0 0 0 50px rgba(178,198,227,.025),inset 0 0 54px rgba(208,231,247,.12)}
+.portal-frame img{filter:grayscale(.08) contrast(1.08) brightness(1.14) drop-shadow(0 0 23px rgba(193,213,239,.25));transition:transform .6s,filter .6s}
+.portal-frame:hover img,.portal-frame:focus-within img{transform:scale(1.06);filter:brightness(1.25) drop-shadow(0 0 28px rgba(201,222,251,.31))}
+.portal-enter{position:absolute;left:50%;bottom:11%;z-index:7;transform:translateX(-50%);white-space:nowrap;padding:13px 20px;border:1px solid rgba(223,235,249,.57);background:rgba(10,15,26,.82);backdrop-filter:blur(10px);font:800 9px var(--sans);letter-spacing:.17em;color:#f5f7fa;transition:background .2s,border-color .2s}
+.portal-enter span{padding-left:11px;color:#d85b75}.portal-enter:hover,.portal-enter:focus-visible{background:rgba(41,50,71,.91);border-color:#fff}
+.rain-toggle{background:rgba(25,34,51,.76);border-color:rgba(221,230,247,.63);min-height:44px}
+.game{border-color:rgba(216,227,242,.26);background:linear-gradient(142deg,#1c2230,#11141e)}
+.game:before{background:radial-gradient(ellipse at 86% 6%,rgba(160,174,215,.23),transparent 64%),linear-gradient(135deg,rgba(227,237,250,.045),transparent 38%)}
+.game:hover{border-color:rgba(231,240,252,.65)}.game.hero-game{border-color:rgba(198,72,111,.56)}
+.game:after{content:"";position:absolute;right:13px;top:13px;width:27px;height:27px;border-top:1px solid rgba(230,239,249,.31);border-right:1px solid rgba(230,239,249,.31);pointer-events:none}
+.manifesto{background:radial-gradient(ellipse at 65% 65%,rgba(83,102,133,.12),transparent 54%),#090c15}
+.rain-off .rain-layer,.rain-off .storm-fog,.rain-off .storm-canvas,.rain-off .storm-glass{opacity:0!important;animation:none!important}
+@keyframes stormFog{from{transform:translateX(-5%)}to{transform:translateX(5%)}}
+@keyframes stormGlow{0%,100%{opacity:.48}50%{opacity:.96}}
+@media(max-width:730px){.hero-layout{padding-top:56px}.storm-caption{font-size:8px;letter-spacing:.10em}.portal-enter{bottom:8%}.hero .mountain-range{height:42%}}
+@media(prefers-reduced-motion:reduce){.storm-light,.storm-fog,.storm-caption .signal{animation:none!important}.storm-canvas{display:none!important}.storm-glass{opacity:.25}}
+
+
+/* HOUSE OF HOLLOW / CONCEPT 03 — DARK STORM, UNFRAMED PORTAL */
+:root{--ink:#060911;--deep:#0b0e16;--slate:#151d2c;--iron:#39485c;--mist:#aab6c5;--metal:#d7dde7;--light:#f1f3f6}
+.preview-bar a{color:#fff;border-bottom:1px solid rgba(255,239,244,.55);margin-left:15px;padding-bottom:2px}
+.hero{
+  background:
+  radial-gradient(ellipse 35% 36% at 74% 44%,rgba(96,115,153,.11),transparent 87%),
+  radial-gradient(ellipse 39% 22% at 24% 94%,rgba(72,88,112,.15),transparent 90%),
+  linear-gradient(180deg,#060912 0%,#080d17 48%,#050810 100%);
+}
+.hero::before{opacity:.105!important}
+.hero .mountain-range{height:46%;opacity:.94;filter:none;z-index:0}
+.hero .mountain-range .far{fill:#202b3c;opacity:.55}
+.hero .mountain-range .mid{fill:#151e2c;opacity:.85}
+.hero .mountain-range .near{fill:#0a111e;opacity:1}
+.hero .mountain-range .forest{fill:#080e18;opacity:.77}
+.hero .rain-layer{opacity:.35;background:repeating-linear-gradient(104deg,transparent 0 94px,rgba(194,216,247,.17) 95px,transparent 96px)}
+.storm-light{background:radial-gradient(ellipse 36% 47% at 77% 31%,rgba(138,161,195,.12),transparent 86%);animation:stormGlow 23s ease-in-out infinite}
+.storm-fog{bottom:2%;height:34%;opacity:.38;background:linear-gradient(90deg,transparent 0,rgba(140,166,191,.1) 21%,rgba(179,195,220,.13) 50%,rgba(113,146,183,.095) 78%,transparent 100%);filter:blur(37px)}
+.storm-glass{opacity:.22}
+.hero h1{color:#f3f4f5}
+.hero h1 em{color:#c7d1e0}
+.portal-frame{width:min(100%,560px);filter:none}
+/* Remove polygonal enclosure completely: floating emblem, one interrupted orbital echo. */
+.portal-frame:before{
+  content:"";width:94%;height:94%;
+  clip-path:none!important;animation:none!important;
+  transform:rotate(-16deg);
+  border-radius:50%;border:1px solid rgba(195,216,240,.095);
+  border-top-color:rgba(211,228,248,.28);
+  border-right-color:rgba(170,192,220,.07);
+  border-bottom-color:rgba(170,192,220,.045);
+  background:none!important;box-shadow:none!important;
+  opacity:.73;pointer-events:none;
+}
+.portal-frame:after{
+  width:83%;height:83%;border-radius:50%;
+  border:1px solid rgba(194,210,234,.085);
+  border-top-color:rgba(204,228,249,.18);
+  background:none!important;box-shadow:none!important;opacity:.60;
+  pointer-events:none;
+}
+.portal-accent{
+  width:88%;height:88%;border-radius:50%;border:1px solid rgba(189,203,222,.10);
+  border-top-color:rgba(196,223,247,.08);border-right-color:transparent;
+  border-bottom-color:rgba(181,196,222,.03);
+  transform:rotate(-26deg);animation:none!important;opacity:.73;
+  box-shadow:none;background:none;pointer-events:none;
+}
+.portal-accent:after{
+  left:auto;right:10%;top:17%;width:7px;height:7px;background:#cf2046;
+  box-shadow:0 0 6px #cc2447,0 0 28px rgba(224,36,71,.75);
+}
+.portal-frame img{
+  width:86%;height:86%;z-index:2;
+  filter:grayscale(.09) contrast(1.13) brightness(1.14) drop-shadow(0 0 25px rgba(179,203,231,.21));
+  -webkit-mask-image:radial-gradient(circle at center,#000 0 40%,rgba(0,0,0,.97) 51%,rgba(0,0,0,.72) 64%,rgba(0,0,0,.16) 78%,transparent 89%);
+  mask-image:radial-gradient(circle at center,#000 0 40%,rgba(0,0,0,.97) 51%,rgba(0,0,0,.72) 64%,rgba(0,0,0,.16) 78%,transparent 89%);
+}
+.portal-frame:hover img,.portal-frame:focus-within img{transform:scale(1.035);filter:grayscale(.05) contrast(1.13) brightness(1.23) drop-shadow(0 0 29px rgba(185,215,246,.25))}
+.portal-frame .fog{
+  inset:19%;background:radial-gradient(circle,rgba(159,180,217,.10),transparent 65%);filter:blur(46px);z-index:-2
+}
+.portal-frame .corner-label{top:6%;right:-1%;font-size:9px;color:#a2aebf}
+.portal-frame .bottom-label{bottom:0;left:3%;color:#98a6b8}
+.portal-enter{
+  bottom:10%;min-width:194px;padding:14px 18px;z-index:8;
+  border-color:rgba(204,215,233,.48);
+  background:rgba(5,10,19,.72);
+  box-shadow:0 10px 29px rgba(1,4,8,.32);
+  backdrop-filter:blur(14px);
+}
+.portal-enter:hover{background:rgba(25,33,49,.88);border-color:rgba(234,243,255,.82)}
+/* Echo the darker graphite and platinum in the rest of the preview. */
+.game{background:linear-gradient(150deg,#131824,#0a0e17);border-color:rgba(197,217,233,.22)}
+.game:hover{border-color:rgba(226,234,251,.47)}
+.game.hero-game{background:linear-gradient(150deg,#1a1420,#0b0f18)}
+.the-worlds{background:linear-gradient(180deg,#0b0f19,#070a11)}
+.manifesto{background:radial-gradient(ellipse at 61% 64%,rgba(64,84,116,.09),transparent 57%),#070a11}
+.files{background:radial-gradient(ellipse at 8% 88%,rgba(73,37,55,.18),transparent 48%),#070910}
+.rain-toggle{background:rgba(6,11,20,.72)}
+@media(max-width:730px){
+  .portal-frame{max-width:350px;max-height:350px}
+  .portal-frame:before{width:93%;height:93%}
+  .portal-frame .corner-label{right:0}
+  .portal-enter{bottom:6%}
+  .hero .mountain-range{height:37%}
+}
+@media(max-width:425px){.portal-frame{max-width:298px;max-height:298px}.portal-enter{min-width:165px;padding:12px 10px;font-size:8px}}
+
+</style>
+</head>
+<body>
+<div class="preview-bar">Design exploration 03 / House of Hollow · Dark Storm · Preview only · Live homepage unchanged · <a href="/house-of-hollow-preview-v2.html">Compare 02 ↗</a></div>
+<header class="site-header"><div class="nav wrap">
+<a class="brand" href="#top" aria-label="House of Hollow preview home"><img src="https://badhollowstudios.com/bad-hollow-mark.png" alt=""><div class="brand-name">BAD HOLLOW<span>STUDIOS · THE HOUSE</span></div></a>
+<nav class="navlinks" aria-label="Explore concept"><a href="#collection">The worlds</a><a href="#signature">Our signature</a><a href="#the-files">The Hollow Files</a><a class="nav-book" href="https://badhollowstudios.com/" target="_blank" rel="noopener noreferrer">CURRENT SITE <span>↗</span></a></nav>
+</div></header>
+<main id="top">
+<section class="hero" aria-labelledby="heroTitle">
+<div class="rain-layer" aria-hidden="true"></div><div class="storm-light" aria-hidden="true"></div><div class="storm-fog" aria-hidden="true"></div><canvas id="stormCanvas" class="storm-canvas" aria-hidden="true"></canvas><div class="storm-glass" aria-hidden="true"></div>
+<svg class="mountain-range" viewBox="0 0 1500 500" preserveAspectRatio="none" aria-hidden="true">
+<path class="far" d="M0 362 C100 335 177 344 241 315 C312 287 343 298 426 324 C491 340 546 268 609 288 C666 311 726 260 800 273 C871 289 921 258 982 282 C1046 307 1111 232 1190 254 C1265 272 1317 304 1405 278 C1454 264 1475 276 1500 282 L1500 500 L0 500Z"/>
+<path class="mid" d="M0 405 C89 382 163 356 242 374 C310 388 348 342 416 352 C485 363 548 325 615 348 C693 377 754 309 838 320 C911 330 947 369 1026 338 C1102 307 1184 321 1243 346 C1353 385 1408 343 1500 326 L1500 500 L0 500Z"/>
+<path class="near" d="M0 437 C104 416 170 434 253 415 C338 399 401 431 472 415 C565 390 628 427 716 418 C806 411 855 444 964 416 C1059 392 1112 410 1178 406 C1259 398 1331 430 1411 406 C1465 388 1490 398 1500 401 L1500 500 L0 500Z"/>
+<g class="forest" aria-hidden="true"><path d="M-28.1 432.5L-15.0 387.9L-1.9 432.5Z"/><path d="M-10.1 435.3L-3.9 420.5L2.4 435.3Z"/><path d="M-3.9 437.0L7.4 400.0L18.7 437.0Z"/><path d="M9.5 437.7L18.9 408.9L28.3 437.7Z"/><path d="M14.2 437.5L26.9 394.3L39.6 437.5Z"/><path d="M25.2 436.8L36.8 398.6L48.4 436.8Z"/><path d="M39.3 435.5L47.6 411.5L55.9 435.5Z"/><path d="M48.9 433.8L61.2 392.5L73.5 433.8Z"/><path d="M61.7 432.8L70.9 404.9L80.1 432.8Z"/><path d="M73.7 432.1L81.6 410.2L89.4 432.1Z"/><path d="M82.7 432.2L93.7 396.4L104.7 432.2Z"/><path d="M95.5 432.7L101.3 419.7L107.1 432.7Z"/><path d="M100.1 433.8L109.9 403.2L119.7 433.8Z"/><path d="M103.9 434.9L116.7 391.5L129.5 434.9Z"/><path d="M117.2 436.2L123.3 421.8L129.4 436.2Z"/><path d="M122.9 437.9L131.2 414.2L139.4 437.9Z"/><path d="M126.6 439.2L137.0 406.2L147.4 439.2Z"/><path d="M132.1 440.3L142.2 408.4L152.3 440.3Z"/><path d="M146.2 442.4L152.1 429.1L157.9 442.4Z"/><path d="M153.4 443.6L159.9 427.6L166.4 443.6Z"/><path d="M161.0 444.5L167.6 428.2L174.2 444.5Z"/><path d="M173.4 444.9L180.0 428.5L186.6 444.9Z"/><path d="M181.7 443.6L193.1 406.2L204.5 443.6Z"/><path d="M187.2 442.4L199.5 401.4L211.7 442.4Z"/><path d="M199.9 439.2L211.3 402.2L222.6 439.2Z"/><path d="M210.7 436.7L218.4 415.6L226.0 436.7Z"/><path d="M213.3 433.8L225.8 391.5L238.3 433.8Z"/><path d="M231.4 428.5L238.3 410.8L245.2 428.5Z"/><path d="M239.0 423.8L249.4 390.9L259.7 423.8Z"/><path d="M246.5 420.5L257.6 384.1L268.8 420.5Z"/><path d="M257.9 417.4L266.4 392.5L274.9 417.4Z"/><path d="M266.5 414.7L276.6 383.3L286.6 414.7Z"/><path d="M277.1 413.2L284.2 394.4L291.3 413.2Z"/><path d="M286.7 412.0L297.3 377.9L307.9 412.0Z"/><path d="M295.5 412.2L308.3 368.6L321.2 412.2Z"/><path d="M310.8 413.2L317.1 397.7L323.5 413.2Z"/><path d="M320.6 414.6L326.3 402.2L331.9 414.6Z"/><path d="M329.8 417.0L338.4 391.9L347.0 417.0Z"/><path d="M339.9 419.5L350.4 386.0L360.9 419.5Z"/><path d="M348.6 421.2L360.0 383.8L371.4 421.2Z"/><path d="M360.5 422.3L367.7 403.2L374.9 422.3Z"/><path d="M367.5 423.2L377.0 394.0L386.5 423.2Z"/><path d="M377.1 423.5L389.9 379.8L402.7 423.5Z"/><path d="M391.1 422.8L401.7 388.9L412.3 422.8Z"/><path d="M401.9 421.3L415.0 376.6L428.1 421.3Z"/><path d="M418.8 419.8L426.4 398.7L434.0 419.8Z"/><path d="M423.5 418.5L435.7 377.6L447.9 418.5Z"/><path d="M436.0 417.8L443.1 398.9L450.3 417.8Z"/><path d="M439.1 417.3L450.0 382.0L460.9 417.3Z"/><path d="M455.4 417.3L462.8 397.1L470.3 417.3Z"/><path d="M461.5 418.2L472.6 382.2L483.7 418.2Z"/><path d="M467.9 419.3L479.2 382.5L490.5 419.3Z"/><path d="M478.0 422.1L490.4 380.6L502.7 422.1Z"/><path d="M495.1 426.5L503.6 401.9L512.0 426.5Z"/><path d="M501.8 430.4L513.6 391.3L525.4 430.4Z"/><path d="M510.4 432.9L519.7 404.5L529.0 432.9Z"/><path d="M522.0 436.4L528.2 421.4L534.5 436.4Z"/><path d="M533.4 441.2L541.1 419.8L548.9 441.2Z"/><path d="M541.2 445.0L553.6 403.2L566.0 445.0Z"/><path d="M549.9 446.5L560.9 410.7L571.9 446.5Z"/><path d="M564.9 448.0L573.7 421.7L582.6 448.0Z"/><path d="M574.6 447.6L587.0 406.2L599.3 447.6Z"/><path d="M588.8 446.1L597.8 419.1L606.8 446.1Z"/><path d="M602.1 443.2L610.2 420.2L618.3 443.2Z"/><path d="M610.8 441.3L617.0 426.1L623.3 441.3Z"/><path d="M621.5 437.4L630.0 412.8L638.4 437.4Z"/><path d="M629.1 434.3L640.4 397.4L651.7 434.3Z"/><path d="M637.6 432.3L648.5 397.2L659.4 432.3Z"/><path d="M644.6 431.0L654.3 401.0L664.0 431.0Z"/><path d="M655.2 429.3L664.2 402.2L673.3 429.3Z"/><path d="M657.9 428.6L669.6 390.1L681.2 428.6Z"/><path d="M664.7 428.1L676.6 388.3L688.6 428.1Z"/><path d="M672.1 427.9L682.0 397.1L691.9 427.9Z"/><path d="M677.3 428.0L689.8 386.1L702.2 428.0Z"/><path d="M692.5 428.4L698.2 416.1L703.8 428.4Z"/><path d="M692.2 429.0L704.5 387.6L716.9 429.0Z"/><path d="M707.4 429.9L714.4 411.6L721.4 429.9Z"/><path d="M714.7 430.8L724.1 402.1L733.5 430.8Z"/><path d="M724.4 431.4L735.6 394.8L746.8 431.4Z"/><path d="M735.5 431.4L747.8 389.9L760.2 431.4Z"/><path d="M748.7 430.7L756.5 408.9L764.3 430.7Z"/><path d="M757.0 429.7L764.0 411.5L771.0 429.7Z"/><path d="M762.1 427.9L772.6 394.3L783.1 427.9Z"/><path d="M768.0 425.9L780.4 384.2L792.8 425.9Z"/><path d="M779.1 424.3L786.0 406.5L792.9 424.3Z"/><path d="M789.6 419.8L799.5 388.9L809.4 419.8Z"/><path d="M797.4 416.4L809.2 377.1L821.1 416.4Z"/><path d="M807.5 414.1L816.1 388.9L824.7 414.1Z"/><path d="M818.5 410.2L830.1 371.7L841.8 410.2Z"/><path d="M824.2 409.0L835.8 370.8L847.4 409.0Z"/><path d="M836.4 407.4L847.6 370.7L858.8 407.4Z"/><path d="M855.1 407.3L861.0 394.0L866.8 407.3Z"/><path d="M855.0 408.0L867.8 364.4L880.6 408.0Z"/><path d="M871.3 410.9L881.5 378.9L891.6 410.9Z"/><path d="M880.8 412.4L886.9 397.9L893.0 412.4Z"/><path d="M889.4 416.9L899.9 383.3L910.4 416.9Z"/><path d="M904.6 421.3L911.4 403.6L918.3 421.3Z"/><path d="M911.4 425.8L923.5 385.3L935.7 425.8Z"/><path d="M924.9 428.7L932.2 408.8L939.6 428.7Z"/><path d="M928.1 430.6L938.5 397.4L949.0 430.6Z"/><path d="M936.8 432.4L945.9 405.2L954.9 432.4Z"/><path d="M945.6 433.7L953.2 412.9L960.7 433.7Z"/><path d="M954.0 435.0L965.8 396.0L977.5 435.0Z"/><path d="M965.8 435.2L976.0 403.0L986.2 435.2Z"/><path d="M976.1 434.5L988.3 393.7L1000.5 434.5Z"/><path d="M992.0 433.3L1000.8 407.2L1009.6 433.3Z"/><path d="M996.6 432.5L1008.1 394.7L1019.5 432.5Z"/><path d="M1011.0 431.4L1019.4 407.1L1027.8 431.4Z"/><path d="M1015.6 430.9L1027.8 389.7L1040.1 430.9Z"/><path d="M1030.7 430.8L1038.3 410.2L1045.8 430.8Z"/><path d="M1037.9 431.3L1047.1 403.3L1056.3 431.3Z"/><path d="M1053.3 433.0L1060.5 413.8L1067.7 433.0Z"/><path d="M1063.2 435.5L1072.9 405.4L1082.6 435.5Z"/><path d="M1072.0 437.9L1082.8 403.1L1093.6 437.9Z"/><path d="M1079.7 439.5L1089.2 410.1L1098.8 439.5Z"/><path d="M1089.3 441.9L1098.9 412.2L1108.6 441.9Z"/><path d="M1099.8 444.2L1109.3 415.0L1118.8 444.2Z"/><path d="M1108.4 445.6L1118.8 412.5L1129.2 445.6Z"/><path d="M1118.2 446.3L1126.9 420.7L1135.6 446.3Z"/><path d="M1120.9 446.4L1132.0 410.5L1143.0 446.4Z"/><path d="M1131.9 445.7L1143.8 406.0L1155.7 445.7Z"/><path d="M1146.5 443.7L1154.9 419.3L1163.3 443.7Z"/><path d="M1148.0 442.0L1161.0 397.8L1174.0 442.0Z"/><path d="M1159.4 439.8L1168.1 414.2L1176.8 439.8Z"/><path d="M1171.2 434.8L1181.1 404.2L1190.9 434.8Z"/><path d="M1185.5 430.2L1192.0 414.3L1198.5 430.2Z"/><path d="M1188.2 427.2L1199.0 392.4L1209.8 427.2Z"/><path d="M1206.6 422.0L1212.2 410.0L1217.8 422.0Z"/><path d="M1211.2 419.9L1218.2 401.4L1225.3 419.9Z"/><path d="M1218.0 418.3L1223.6 405.7L1229.3 418.3Z"/><path d="M1219.3 416.5L1230.5 379.8L1241.7 416.5Z"/><path d="M1232.9 414.5L1242.5 385.0L1252.0 414.5Z"/><path d="M1237.1 414.0L1249.7 371.3L1262.3 414.0Z"/><path d="M1251.7 414.0L1260.2 389.4L1268.7 414.0Z"/><path d="M1260.3 415.2L1273.1 372.0L1285.8 415.2Z"/><path d="M1268.8 416.3L1280.6 376.8L1292.5 416.3Z"/><path d="M1283.0 418.6L1293.9 383.5L1304.8 418.6Z"/><path d="M1291.6 419.6L1299.3 398.3L1307.0 419.6Z"/><path d="M1301.8 421.3L1310.5 395.6L1319.2 421.3Z"/><path d="M1318.0 422.7L1323.7 410.1L1329.4 422.7Z"/><path d="M1329.7 423.0L1335.7 409.2L1341.7 423.0Z"/><path d="M1334.3 422.8L1342.9 397.4L1351.6 422.8Z"/><path d="M1344.0 422.2L1350.7 405.3L1357.3 422.2Z"/><path d="M1356.6 420.4L1364.1 400.0L1371.6 420.4Z"/><path d="M1364.4 418.4L1376.4 378.4L1388.4 418.4Z"/><path d="M1375.6 417.3L1383.3 396.2L1390.9 417.3Z"/><path d="M1381.1 416.5L1389.1 394.0L1397.1 416.5Z"/><path d="M1389.5 415.2L1401.8 373.9L1414.2 415.2Z"/><path d="M1401.9 414.9L1413.0 379.2L1424.0 414.9Z"/><path d="M1410.2 415.5L1421.5 378.5L1432.8 415.5Z"/><path d="M1424.8 417.4L1433.8 390.5L1442.8 417.4Z"/><path d="M1430.0 419.5L1442.0 379.5L1454.0 419.5Z"/><path d="M1439.4 421.4L1448.0 395.9L1456.7 421.4Z"/><path d="M1448.0 425.8L1460.1 385.2L1472.3 425.8Z"/><path d="M1459.1 428.8L1467.4 404.5L1475.8 428.8Z"/><path d="M1471.1 433.9L1479.5 409.6L1487.9 433.9Z"/><path d="M1475.9 437.4L1488.0 397.0L1500.1 437.4Z"/><path d="M1483.8 440.4L1496.4 398.0L1509.0 440.4Z"/><path d="M1488.7 442.2L1501.8 397.6L1514.8 442.2Z"/><path d="M1503.3 444.2L1509.3 430.3L1515.3 444.2Z"/><path d="M1515.2 446.5L1522.2 428.4L1529.1 446.5Z"/><path d="M1517.0 447.0L1530.0 402.6L1543.0 447.0Z"/></g></svg>
+<div class="hero-layout wrap"><div class="hero-copy">
+<div class="hero-upper"><span class="red-dot"></span><span class="eyebrow">Independent worlds / forged in the Pacific Northwest</span><span class="small-rule"></span></div><div class="storm-caption"><b class="signal" aria-hidden="true"></b> REPORT 003 / THE STORM HAS GROWN DARKER</div>
+<h1 id="heroTitle"><span class="break">Beautifully</span><span class="break"><em class="under">unusual.</em></span></h1>
+<p class="hero-lead">Made under dark skies. Played everywhere. <strong>BAD Hollow Studios</strong> creates strange little worlds to get lost in, from mischievous pitties to unsolved mysteries. A little darkness. A lot of wonder. Always a way in.</p>
+<div class="hero-buttons">
+<a class="button solid" href="#collection">EXPLORE THE WORLDS <span aria-hidden="true">↗</span></a>
+<a class="button ghost" href="https://badhollowstudios.com/guilt-grid/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM15 17h6m-3-3v6"/></svg> TRY A FREE MYSTERY</a>
+</div>
+<div class="hero-stat"><div class="number">07</div><p>Original releases<span><br>iOS · selected games on Android</span></p></div>
+</div>
+<div class="portal-frame" role="img" aria-label="BAD Hollow silver portal floating freely in a dark Pacific Northwest storm with a faint orbital halo"><div class="fog"></div><div class="portal-accent" aria-hidden="true"></div><img src="https://badhollowstudios.com/bad-hollow-mark.png" alt="BAD Hollow Studios silver portal emblem"><span class="corner-label">THE PORTAL / 001</span><span class="bottom-label">ENTER THE HOLLOW</span><a class="portal-enter" href="#collection">ENTER THE HOLLOW <span aria-hidden="true">↗</span></a></div>
+</div>
+<div class="hero-footer wrap"><span>MADE UNDER DARK SKIES · EST. 2026</span><button class="rain-toggle" type="button" id="rainToggle" aria-pressed="true" aria-label="Switch off the storm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 15l-2 4M12 15l-2 4M18 15l-2 4M7 13a4 4 0 0 1 .8-7.9 6 6 0 0 1 11 2.2A3 3 0 0 1 18 13H7Z"/></svg><span id="rainText">Storm on</span></button></div>
+</section>
+<section id="collection" class="collection wrap" aria-labelledby="worldsTitle">
+<div class="section-header"><div><div class="eyebrow">01 / The worlds</div><h2 id="worldsTitle">Come for the <em>mystery.</em><br>Stay for the play.</h2></div><p>Distinct moods. One signature. Explore a game, try a mystery, or take a little piece of the Hollow with you.</p></div>
+<div class="game-grid">
+<article class="game hero-game"><div class="game-kicker"><span class="red-dot"></span> New release / the pack is unleashed</div><img class="game-icon" src="https://badhollowstudios.com/pittie-pop.png" alt="Pittie Pop: Unleashed icon"><h3>Pittie Pop: Unleashed</h3><p>Four pups. Wild combos. A playful little arcade universe with big personality.</p><div class="game-ctas"><a href="https://apps.apple.com/us/app/pittie-pop-unleashed/id6820443784" target="_blank" rel="noopener noreferrer"> &nbsp; iOS ↗</a><a href="https://play.google.com/store/apps/details?id=com.badhollowstudios.pittie_pop" target="_blank" rel="noopener noreferrer">▶ &nbsp; Android ↗</a></div></article>
+<article class="game"><div class="game-kicker"><span class="red-dot"></span> The mysteries</div><img class="game-icon" src="https://badhollowstudios.com/guilt-grid.png" alt="Guilt Grid icon" onerror="this.src='https://badhollowstudios.com/bad-hollow-mark.png'"><h3>Guilt Grid</h3><p>Every suspect has a story. Every grid has an answer. Your first case is waiting.</p><div class="game-ctas"><a class="full" href="https://badhollowstudios.com/guilt-grid/">◇ &nbsp; TRY FREE CASES ↗</a><a href="https://apps.apple.com/app/apple-store/id6791083356?pt=129173710&amp;ct=House_of_Hollow_Preview&amp;mt=8" target="_blank" rel="noopener noreferrer"> &nbsp; iOS ↗</a><a href="https://play.google.com/store/apps/details?id=com.badhollowstudios.guiltgrid" target="_blank" rel="noopener noreferrer">▶ &nbsp; Android ↗</a></div></article>
+<article class="game"><div class="game-kicker"><span class="red-dot"></span> The cozy worlds</div><img class="game-icon" src="https://badhollowstudios.com/pittie-puzzles.png" alt="Pittie Puzzles icon"><h3>Pittie Puzzles</h3><p>Rainy afternoons, happy paws, and a thousand tiny reasons to stay awhile.</p><div class="game-ctas"><a href="https://apps.apple.com/us/app/pittie-puzzles/id6816330434" target="_blank" rel="noopener noreferrer"> &nbsp; iOS ↗</a><a href="https://play.google.com/store/apps/details?id=com.pittiepuzzles.pittie_puzzles" target="_blank" rel="noopener noreferrer">▶ &nbsp; Android ↗</a></div></article>
+</div></section>
+<section class="the-worlds" aria-labelledby="moreWorldsTitle"><div class="wrap worlds-layout"><div class="worlds-label"><div class="eyebrow">More to discover</div><h3 id="moreWorldsTitle">A house of many worlds.</h3><p>Not every story looks alike. That's the point.</p></div><div class="worlds-list">
+<a class="world-mini" href="https://apps.apple.com/us/app/scratch-vault/id6800211745" target="_blank" rel="noopener noreferrer"><img src="https://badhollowstudios.com/scratch-vault.png" alt=""><span>Scratch Vault<small>iOS live · Android coming soon ↗</small></span></a>
+<a class="world-mini" href="https://apps.apple.com/us/app/fade-away/id6793329641" target="_blank" rel="noopener noreferrer"><img src="https://badhollowstudios.com/fade-away.png" alt=""><span>Fade/Away<small>iOS · Android ↗</small></span></a>
+<a class="world-mini" href="https://apps.apple.com/us/app/totality-the-art-of-alignment/id6825215404" target="_blank" rel="noopener noreferrer"><img src="https://badhollowstudios.com/totality.png" alt=""><span>Totality<small>Discover on iOS ↗</small></span></a>
+<a class="world-mini" href="https://apps.apple.com/us/app/pocket-mission/id6823531764" target="_blank" rel="noopener noreferrer"><img src="https://badhollowstudios.com/pocket-mission.png" alt=""><span>Pocket Mission<small>Discover on iOS ↗</small></span></a>
+</div></div></section>
+<section class="manifesto" id="signature" aria-labelledby="signatureTitle"><div class="wrap manifesto-grid">
+<div class="facet-art" role="img" aria-label="An abstract faceted silver jewel suspended within an eight-sided geometry">
+<svg viewBox="0 0 450 450" aria-hidden="true"><defs><linearGradient id="platinum" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f5f8fc" stop-opacity=".88"/><stop offset=".29" stop-color="#70829a" stop-opacity=".38"/><stop offset=".62" stop-color="#cdd9e7" stop-opacity=".68"/><stop offset="1" stop-color="#374558" stop-opacity=".30"/></linearGradient></defs>
+<g fill="none" stroke="url(#platinum)" stroke-width="1.1"><path d="M135 45L315 45L405 135L405 315L315 405L135 405L45 315L45 135Z"/><path d="M168 80L282 80L370 168L370 282L282 370L168 370L80 282L80 168Z"/><path d="M135 45L225 225L315 45M405 135L225 225L405 315M315 405L225 225L135 405M45 315L225 225L45 135"/><path d="M225 80L370 225L225 370L80 225Z"/><circle cx="225" cy="225" r="97" stroke-opacity=".6"/><path d="M225 127v196M127 225h196"/></g><circle cx="225" cy="225" r="8" fill="#c72f50"/><circle cx="225" cy="225" r="22" fill="none" stroke="#bd2e4d" opacity=".45"/><g fill="#cbd8e7" opacity=".65"><circle cx="135" cy="45" r="2"/><circle cx="315" cy="405" r="2"/><circle cx="45" cy="315" r="2"/><circle cx="405" cy="135" r="2"/></g></svg>
+<span class="facet-badge">OBJECT / 001 · THE HOLLOW FACET</span></div>
+<div><div class="eyebrow">02 / The signature</div><h2 id="signatureTitle">Forged in rain.<br><em>Finished in silver.</em></h2><p>The Pacific Northwest, sculptural geometry, cold precious metals, and a single flash of crimson. This is our visual language. Quietly theatrical. Unmistakably ours.</p><p>Underneath the atmosphere are games made to be enjoyed, not just admired. A beautiful entrance should always lead somewhere interesting.</p><div class="mantra">STORM <span class="slash">/</span> SILVER <span class="slash">/</span> THE UNEXPECTED</div></div>
+</div></section>
+<section class="files" id="the-files" aria-labelledby="filesTitle"><div class="wrap files-grid"><div class="file-example"><div class="file-corner"><span>BAD HOLLOW / FILE 001</span><span>◇</span></div><h3>Every alibi<br>has a crack.</h3><div class="file-bottom"><b>THE HOLLOW FILES</b> &nbsp; / &nbsp; GUILT GRID &nbsp; / &nbsp; CASE NOTES</div></div>
+<div class="files-copy"><div class="eyebrow">03 / The Hollow Files</div><h2 id="filesTitle">A studio worth<br><em>talking about.</em></h2><p>A shared visual language for launch trailers, creator clips, press kits, and every little window into the Hollow. Silver framing, crisp typography, an unmistakable red signature, and real gameplay at the center.</p><a class="button ghost" href="mailto:business@badhollowstudios.com?subject=BAD%20Hollow%20Studios%20%E2%80%94%20Press%20%26%20Creator%20Inquiry">PRESS & CREATOR INQUIRIES <span aria-hidden="true">↗</span></a></div>
+</div></section>
+</main>
+<div class="wrap footer"><div class="small">BAD HOLLOW STUDIOS LLC<br><span style="font-weight:500;color:#808ca0">DESIGN EXPLORATION / HOUSE OF HOLLOW 003</span></div><nav aria-label="Social channels"><a href="https://www.instagram.com/bad.hollow.studios/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.tiktok.com/@bad.hollow.studios" target="_blank" rel="noopener noreferrer">TikTok ↗</a><a href="https://badhollowstudios.com/" target="_blank" rel="noopener noreferrer">Current website ↗</a></nav></div>
+<script>
+(function(){
+const canvas=document.getElementById('stormCanvas'),hero=document.querySelector('.hero'),
+btn=document.getElementById('rainToggle'),label=document.getElementById('rainText');
+if(!canvas||!hero||!btn||!label)return;
+const ctx=canvas.getContext('2d',{alpha:true});if(!ctx)return;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let enabled=!reduced.matches,visible=!document.hidden,w=1,h=1,dpr=1,drops=[],raf=0,last=0;
+function drop(front=false,top=false){const length=front?45+Math.random()*95:20+Math.random()*55;
+return{x:Math.random()*w,y:top?-length-Math.random()*h:Math.random()*h,length: length,speed:front?330+Math.random()*310:190+Math.random()*200,drift:-.16-Math.random()*.15,width:front?1+Math.random()*1.3:.65+Math.random()*.7,alpha:front?.28+Math.random()*.32:.19+Math.random()*.25,front};}
+function resize(){
+const rect=hero.getBoundingClientRect();w=Math.max(1,Math.round(rect.width));h=Math.max(1,Math.round(rect.height));dpr=Math.min(1.8,devicePixelRatio||1);
+canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);
+drops=Array.from({length:Math.max(150,Math.min(440,Math.round(w*h/2700)))},(_,i)=>drop(i%3===0));}
+function draw(){ctx.clearRect(0,0,w,h);
+for(const d of drops){ctx.beginPath();ctx.moveTo(d.x,d.y);ctx.lineTo(d.x+d.drift*d.length,d.y+d.length);ctx.lineWidth=d.width;ctx.strokeStyle=(d.front?'rgba(227,243,255,':'rgba(175,210,243,')+d.alpha.toFixed(3)+')';ctx.stroke();
+if(d.front){ctx.beginPath();ctx.arc(d.x+d.drift*d.length,d.y+d.length,Math.max(.6,d.width*.38),0,6.283);ctx.fillStyle='rgba(231,244,255,'+(d.alpha*.55).toFixed(3)+')';ctx.fill();}}}
+function frame(time){raf=0;if(!enabled||!visible)return;const dt=Math.min(.05,(time-(last||time))/1000);last=time;
+for(let i=0;i<drops.length;i++){let d=drops[i];d.x+=d.speed*d.drift*dt;d.y+=d.speed*dt;if(d.y>h+140||d.x<-140)drops[i]=drop(d.front,true);}
+draw();raf=requestAnimationFrame(frame);}
+function stop(){if(raf)cancelAnimationFrame(raf);raf=0;last=0;ctx.clearRect(0,0,w,h);}
+function start(){if(!enabled||!visible||reduced.matches||raf)return;last=0;raf=requestAnimationFrame(frame);}
+function setMode(on){enabled=!!on&&!reduced.matches;document.body.classList.toggle('rain-off',!enabled);btn.setAttribute('aria-pressed',String(enabled));btn.setAttribute('aria-label',enabled?'Switch off the storm':'Switch on the storm');label.textContent=enabled?'Storm on':'Storm off';if(enabled)start();else stop();}
+btn.addEventListener('click',()=>setMode(!enabled));
+document.addEventListener('visibilitychange',()=>{visible=!document.hidden;if(visible)start();else stop();});
+window.addEventListener('resize',()=>{resize();if(enabled)start();},{passive:true});
+if(reduced.addEventListener)reduced.addEventListener('change',()=>{resize();setMode(!reduced.matches);});
+resize();setMode(enabled);
+})();
+</script>
+</body></html>
